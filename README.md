@@ -1,40 +1,36 @@
 # windows-sysmon-lab
 Set up a Windows 10 lab environment and install Sysmon for endpoint monitoring practice.
-🖥 Environment
 
-OS: Windows 10
+# Windows 10 + Sysmon Lab Setup
 
-Tool: Sysmon
+## 📌 Overview
+This project documents the setup of a Windows 10 lab environment and the installation of Sysmon for endpoint monitoring practice.
 
-Purpose: Monitor system activity and generate logs for analysis
+The goal is to build a foundational blue team lab to better understand process monitoring, event logging, and endpoint visibility.
 
-⚙️ Installation Steps
+---
 
-Installed Windows 10 VM
+## 🖥 Lab Environment
 
-Downloaded Sysmon
+- Operating System: Windows 10 (Virtual Machine)
+- Monitoring Tool: Sysmon
+- Log Viewer: Windows Event Viewer
+- Purpose: Endpoint activity monitoring and log analysis practice
 
-Installed using:
+---
 
-sysmon -i
+## ⚙️ Installation Process
 
+### 1️⃣ Windows 10 Setup
+- Installed Windows 10 in a virtual machine.
+- Completed basic OS configuration.
+- Verified system updates.
 
-Verified installation
+📷 *Screenshot: Windows 10 VM running*
 
-Checked Event Viewer → Applications and Services Logs → Microsoft → Windows → Sysmon
+---
 
-📊 What I Observed
+### 2️⃣ Sysmon Installation
+- Downloaded Sysmon.
+- Installed using the command:
 
-Process creation events
-
-Network connection logs
-
-File creation timestamps
-
-🧠 What I Learned
-
-Sysmon logs are detailed but require filtering
-
-Event IDs matter (e.g., Process Creation = Event ID 1)
-
-Endpoint monitoring is foundational for SOC roles
