@@ -57,7 +57,8 @@ Key observations:
 - Event ID 1: Process Creation
 - Event ID 3: Network Connection
 - Event ID 11: File Creation
-
+  
+![Sysmon Setup](screenshots/sysmon-install.png)
 📷 *Screenshot: Sysmon logs in Event Viewer*
 
 ---
